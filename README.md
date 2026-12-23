@@ -4,6 +4,8 @@ Copy asset packages and their dependencies into project content through Unreal E
 
 Public documentation for the commercial Fab plugin from Corivo. This repository contains documentation only. The plugin source, binaries and project files are distributed separately through Fab.
 
+**[Get it on Fab](https://www.fab.com/listings/cf0dd17f-84f5-41d6-ba24-f3c9df8219ff)**
+
 <!-- AI_SETUP_PROMPT_START -->
 ## Set up with your AI assistant
 
